@@ -1,5 +1,5 @@
 For the coming weeks:
-# Kahoots on following units:
+### Kahoots on following units:
 
 Unit 1 - Digital Information, 
 
@@ -12,9 +12,9 @@ Unit 7 - Parameters, Return, and Libraries,
 Unit 10 - Cybersecurity and Global Impacts
 
 
-Going over AP tests in Khan Academy as well as previous years' practice AP Exams on Collegeboard.
+### Going over AP tests in Khan Academy as well as previous years' practice AP Exams on Collegeboard.
 
-Also looking over the following Code.org units:
+### Also looking over the following Code.org units:
 
 1.Variables, Conditionals, and Functions
 
