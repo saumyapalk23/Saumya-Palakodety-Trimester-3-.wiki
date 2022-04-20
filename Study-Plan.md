@@ -17,7 +17,7 @@ Unit 10 - Cybersecurity and Global Impacts
 ### Also looking over the following Code.org units:
 
 
-1.Variables, Conditionals, and Functions
+1. Variables, Conditionals, and Functions
 
 2. Lists, Loops, and Traversals
 
