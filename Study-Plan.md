@@ -26,3 +26,6 @@ Unit 10 - Cybersecurity and Global Impacts
 4. The Create PT Survival Guide  & Unit 8 in code.org
 
 
+Study Reflection for week 1:
+This week I studied by going many units on code.org. I also did practice AP Exams and I definitely enjoyed doing test corrections since I feel like I know where I went wrong on the first practice MCQ. 
+
